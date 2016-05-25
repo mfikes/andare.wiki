@@ -21,4 +21,4 @@ Ran 41 tests containing 132 assertions.
 
 
 # Gotchas
-A [problem](https://github.com/technomancy/leiningen/issues/2066) with leiningen plugin exclusions prevents use of andare with `lein figwheel`. Solutions are (1) add figwheel et al as a dependency, exclude core.async, and script fw yourself  (more code), or (2) run  `lein cljsbuild auto` until leiningen gets patched (no code)
+A [problem](https://github.com/technomancy/leiningen/issues/2066) with leiningen plugin exclusions prevents use of andare with `lein figwheel`. Solutions are (1) add figwheel et al as a dependency, exclude core.async, and script fw yourself, (2) in your bootstrap load fn, have a special path for andare when it encounters core.async , or (3) run  `lein cljsbuild auto` until leiningen gets patched
