@@ -18,3 +18,7 @@ Testing cljs.core.async.tests
 Ran 41 tests containing 132 assertions.
 0 failures, 0 errors.
 ```
+
+
+# Gotchas
+A [problem](https://github.com/technomancy/leiningen/issues/2066) with leiningen plugin exclusions prevents use of andare with `lein figwheel`. Solutions are (1) add figwheel et al as a dependency, exclude core.async, and script fw yourself  (more code), or (2) run  `lein cljsbuild auto` until leiningen gets patched (no code)
