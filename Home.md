@@ -29,7 +29,7 @@ Ran 41 tests containing 132 assertions.
 
 # Releasing
 
-1. Update `project.clj`
+1. Update `project.clj` (and `README.md` if `core.async` version changed)
 2. Update GitHub tag / release
 3. `lein clojars deploy`
 
