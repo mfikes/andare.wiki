@@ -19,6 +19,20 @@ Ran 41 tests containing 132 assertions.
 0 failures, 0 errors.
 ```
 
+# Updating with Latest `core.async`
+
+1. Create a new git remote named `upstream` that points at https://github.com/clojure/core.async
+2. Track upstream locally
+3. Merge upstream into Andare master, taking Andare's `README.md` to resolve conflicts there.
+4. Test as usual per https://github.com/mfikes/andare/wiki#testing
+5. Commit as "Track upstream 0.2.xxx"
+
+# Releasing
+
+1. Update `project.clj`
+2. Update GitHub tag / release
+3. `lein clojars deploy`
+
 
 # Gotchas
 A [problem](https://github.com/technomancy/leiningen/issues/2066) with leiningen plugin exclusions prevents use of andare with `lein figwheel`. Solutions are (1) add figwheel et al as a dependency, exclude core.async, and script fw yourself, (2) in your bootstrap load fn, have a special path for andare when it encounters core.async , or (3) run  `lein cljsbuild auto` until leiningen gets patched
