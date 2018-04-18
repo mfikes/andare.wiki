@@ -17,7 +17,7 @@
 ## NPM
 
 1. Update `package.json` to reflect current release version
-2. `npm pack`
+2. (Optional) `npm pack` and check package contents that would be deployed
 3. `npm publish`
 
 # Gotchas
