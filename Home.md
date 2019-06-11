@@ -12,7 +12,7 @@
 
 1. Update `project.clj` (and `README.md` if `core.async` version changed)
 2. Update GitHub tag / release
-3. `lein deploy closers`
+3. `lein deploy clojars`
 
 ## NPM
 
