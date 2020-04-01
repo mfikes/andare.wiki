@@ -3,14 +3,13 @@
 1. Create a new git remote named `upstream` that points at https://github.com/clojure/core.async
 2. Track upstream locally
 3. Merge upstream into Andare master, taking Andare's `README.md` to resolve conflicts there.
-4. Test as usual using, `lein test`, `lein cljsbuild once, open script/runtests.html`, `lein tach lumo|planck` 
-5. Commit as "Track upstream 0.2.xxx"
+4. Test as usual using, `lein test`, `lein cljsbuild once, open script/runtests.html`, `lein tach lumo|planck`
 
 # Releasing
 
 ## Clojars
 
-1. Update `project.clj` (and `README.md` if `core.async` version changed)
+1. Update `project.clj` and `README.md`
 2. Update GitHub tag / release
 3. `lein deploy clojars`
 
